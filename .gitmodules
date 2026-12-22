@@ -1,6 +1,6 @@
-[submodule "Benchmark"]
+[submodule "ThirdParty/Benchmark"]
 	path = ThirdParty/Benchmark
 	url = https://github.com/google/benchmark.git
-[submodule "Boost"]
+[submodule "ThirdParty/Boost"]
 	path = ThirdParty/Boost
 	url = https://github.com/boostorg/boost.git
