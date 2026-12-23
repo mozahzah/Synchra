@@ -25,9 +25,9 @@ using ElementTestType = float;
 */
 #if MEMORY_OPERATIONS_BENCHMARK
 #define ARGS_B1 Arg(ELEMENT_TEST_SIZE)->Unit(benchmark::kMicrosecond)->UseManualTime()
-BENCHMARK_TEMPLATE(BM_SPSCQueue_Push,     ElementTestType)->ARGS_B1;
+BENCHMARK_TEMPLATE(BM_SynchraSPSCQueue_Push,     ElementTestType)->ARGS_B1;
 BENCHMARK_TEMPLATE(BM_BoostSPSCQueue_Push,  ElementTestType)->ARGS_B1;
-BENCHMARK_TEMPLATE(BM_SPSCQueue_Pop,      ElementTestType)->ARGS_B1;
+BENCHMARK_TEMPLATE(BM_SynchraSPSCQueue_Pop,      ElementTestType)->ARGS_B1;
 BENCHMARK_TEMPLATE(BM_BoostSPSCQueue_Pop,   ElementTestType)->ARGS_B1;
 #endif
 
@@ -44,7 +44,7 @@ BENCHMARK_TEMPLATE(BM_BoostSPSCQueue_Pop,   ElementTestType)->ARGS_B1;
 */
 #if INTER_THREAD_LATENCY_BENCHMARK
 #define ARGS_B2 Arg(ELEMENT_TEST_SIZE)->Unit(benchmark::kMicrosecond)->UseManualTime()
-BENCHMARK_TEMPLATE(BM_SPSCQueue_Latency,      ElementTestType)->ARGS_B2;
+BENCHMARK_TEMPLATE(BM_SynchraSPSCQueue_Latency,      ElementTestType)->ARGS_B2;
 BENCHMARK_TEMPLATE(BM_BoostSPSCQueue_Latency,   ElementTestType)->ARGS_B2;
 #endif
 

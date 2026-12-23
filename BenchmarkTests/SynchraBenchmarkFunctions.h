@@ -13,7 +13,7 @@
 #include "Synchra.h"
 
 template<typename ElementType>
-static void BM_SPSCQueue_Push(benchmark::State& state)
+static void BM_SynchraSPSCQueue_Push(benchmark::State& state)
 {
     const unsigned int N = state.range(0);
     for (auto _ : state)
@@ -53,7 +53,7 @@ static void BM_BoostSPSCQueue_Push(benchmark::State& state)
 }
 
 template<typename ElementType>
-static void BM_SPSCQueue_Pop(benchmark::State& state)
+static void BM_SynchraSPSCQueue_Pop(benchmark::State& state)
 {
     const unsigned int N = state.range(0);
     for (auto _ : state)
@@ -105,7 +105,7 @@ static void BM_BoostSPSCQueue_Pop(benchmark::State& state)
 }
 
 template<typename ElementType>
-static void BM_SPSCQueue_Latency(benchmark::State& state)
+static void BM_SynchraSPSCQueue_Latency(benchmark::State& state)
 {
     const unsigned int N = state.range(0);
     synchra::SPSCQueue<ElementType> Queue1(N), Queue2(N);
