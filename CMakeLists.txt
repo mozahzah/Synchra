@@ -31,8 +31,15 @@ message("Including Third Party Libraries")
 set(BENCHMARK_DOWNLOAD_DEPENDENCIES ON)
 set(BENCHMARK_ENABLE_TESTING OFF)
 add_subdirectory(ThirdParty/Benchmark)
+
+include(FetchContent)
 set(BOOST_INCLUDE_LIBRARIES lockfree)
-add_subdirectory(ThirdParty/Boost)
+FetchContent_Declare(
+    Boost
+    URL https://github.com/boostorg/boost/releases/download/boost-1.93.0/boost-1.93.0-cmake.tar.gz
+    DOWNLOAD_EXTRACT_TIMESTAMP ON
+)
+FetchContent_MakeAvailable(Boost)
 
 message("Adding benchmark tests")
 add_subdirectory(BenchmarkTests)

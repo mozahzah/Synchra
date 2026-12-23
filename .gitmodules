@@ -1,6 +1,3 @@
 [submodule "ThirdParty/Benchmark"]
 	path = ThirdParty/Benchmark
 	url = https://github.com/google/benchmark.git
-[submodule "ThirdParty/Boost/lockfree"]
-	path = ThirdParty/Boost/lockfree
-	url = https://github.com/boostorg/lockfree.git
