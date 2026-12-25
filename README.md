@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/Interactive-Echoes/IEResources/raw/master/IE-Brand-Kit/IE-Logo-Alt-NoBg.png?">
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Interactive-Echoes/IEResources/raw/master/IE-Brand-Kit/IE-Logo-NoBg.png?">
-  <img alt="IELogo" width="128">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/mozahzah/Synchra/raw/master/Resources/synchra-logo-black.png?">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/mozahzah/Synchra/raw/master/Resources/synchra-logo-white.png?">
+  <img alt="Logo" width="128">
   </picture>
 </div>
 
