@@ -10,7 +10,7 @@
 Synchra is a high-performance concurrency library providing modern concurrent data structures and other synchronization primitives.
 
 > [!IMPORTANT] 
-> For installation and integration instructions, please refer to the Wiki here: [Synchra Wiki](https://github.com/Interactive-Echoes/Synchra/wiki)
+> For installation and integration instructions, please refer to the Wiki here: [Synchra Wiki](https://github.com/Imozahzah/Synchra/wiki)
 
 ## Included syncronization primitives and concurrent data atructures
 
