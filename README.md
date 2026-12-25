@@ -4,7 +4,7 @@
 
 </div>
 
-Synchra is a high-performance concurrency library providing modern concurrent data structures and other synchronization primitives.
+Synchra is a high-performance concurrency library providing modern concurrent data structures and other synchronization objects.
 
 > [!IMPORTANT] 
 > For installation and integration instructions, please refer to the Wiki here: [Synchra Wiki](https://github.com/mozahzah/Synchra/wiki)
