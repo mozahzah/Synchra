@@ -1,16 +1,17 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://github.com/Interactive-Echoes/IEResources/raw/master/IE-Brand-Kit/IE-Logo-Alt-NoBg.png?">
-    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/Interactive-Echoes/IEResources/raw/master/IE-Brand-Kit/IE-Logo-NoBg.png?">
-  <img alt="IELogo" width="128">
+    <source media="(prefers-color-scheme: light)" srcset="https://github.com/mozahzah/Synchra/raw/master/Resources/synchra-logo-black.png?">
+    <source media="(prefers-color-scheme: dark)" srcset="https://github.com/mozahzah/Synchra/raw/master/Resources/synchra-logo-white.png?">
+  <img alt="Logo" width="250">
   </picture>
 </div>
 
-# Synchra
+---
+
 Synchra is a high-performance concurrency library providing modern concurrent data structures and other synchronization primitives.
 
 > [!IMPORTANT] 
-> For installation and integration instructions, please refer to the Wiki here: [Synchra Wiki](https://github.com/Interactive-Echoes/Synchra/wiki)
+> For installation and integration instructions, please refer to the Wiki here: [Synchra Wiki](https://github.com/Imozahzah/Synchra/wiki)
 
 ## Included syncronization primitives and concurrent data atructures
 
