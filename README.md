@@ -16,7 +16,7 @@ A templated class providing lock-free and wait-free read access to an object, wi
 - **SPSCQueue**  
 A lock-free and wait-free single-producer single-consumer (SPSC) FIFO Queue concurrent data structure, designed with fully padded access to prevent false sharing. On some hardware, the Synchra SPSCQueue outperforms Boost's spsc_queue implementation.
 - **SPMCQueue**  
-A lock-free single-producer multi-consumer (SPMC) FIFO Queue concurrent data structure. The producer operates in a lock-free and wait-free manner, while consumers synchronize using a spinlock. The structure is fully padded to avoid false sharing and uses a single atomic size counter along with an atomic read flag to manage consumer synchronization.
+A single-producer multi-consumer (SPMC) FIFO Queue concurrent data structure. The producer operates in a lock-free and wait-free manner, while consumers synchronize using a spinlock. The structure is fully padded to avoid false sharing and uses a single atomic size counter along with an atomic read flag to manage consumer synchronization.
 
 ## Repository Structure
 This repository is organized across two main branches:
