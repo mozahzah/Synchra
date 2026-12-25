@@ -27,23 +27,6 @@ add_library(Synchra INTERFACE)
 target_include_directories(Synchra INTERFACE ${CMAKE_CURRENT_SOURCE_DIR})
 target_compile_options(Synchra INTERFACE $<$<CXX_COMPILER_ID:GNU>:-Wno-interference-size>)
 
-message("Including Third Party Libraries")
-set(BENCHMARK_DOWNLOAD_DEPENDENCIES ON)
-set(BENCHMARK_ENABLE_TESTING OFF)
-add_subdirectory(ThirdParty/Benchmark)
-
-include(FetchContent)
-set(BOOST_INCLUDE_LIBRARIES lockfree)
-FetchContent_Declare(
-    Boost
-    URL https://github.com/boostorg/boost/releases/download/boost-1.93.0/boost-1.93.0-cmake.tar.gz
-    DOWNLOAD_EXTRACT_TIMESTAMP ON
-)
-FetchContent_MakeAvailable(Boost)
-
-message("Adding benchmark tests")
-add_subdirectory(BenchmarkTests)
-
 message("Setting up install")
 install(TARGETS ${PROJECT_NAME}
   LIBRARY DESTINATION ${CMAKE_INSTALL_LIBDIR}

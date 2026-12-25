@@ -1,3 +1,0 @@
-[submodule "ThirdParty/Benchmark"]
-	path = ThirdParty/Benchmark
-	url = https://github.com/google/benchmark.git
